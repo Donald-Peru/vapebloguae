@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pod Salt 15000 Dubai</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 2% 10%, rgba(245,95,41,0.12), transparent 25%),
+    radial-gradient(circle at bottom right, rgba(255,95,41,0.35), transparent 20%),
+    #000;
+  color: #fff;
+}
+
+/* ================= HEADER ================= */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  z-index: 10;
+  background: transparent;
+  backdrop-filter: blur(.5px);
+  transition: background 0.3s ease, padding 0.3s ease;
+}
+
+header.scrolled {
+  background: rgba(0,0,0,0.6);
+  padding: 15px 40px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.logo img {
+  max-width: 180px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 15px;
+  padding: 5px 15px;
+}
+
+/* ================= HERO ================= */
+.hero {
+  width: 100%;
+  height: 100vh;
+  background: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJRAHU5Xm8W246yAXw-K7UhrC8yrVe6f4ZBnY6N_5A0UUj5KbURzBO0uSfhFBpc-D6whXvjUZbv3pS47WuLuTJLjGttFChsQ0y0AqquW7Yp7itCrG5Xdc_bzmuoIAiF-NaCbWA_aMahdqzX012QOGAKXb1EEyhwWKdMUxMKaV2hiJ2MV_yfjPrj2nYk54/s1600/360_F_190328389_1psOxsIcrXswoIJqljLcHfMnpgGlAOb2.jpg') right/contain no-repeat;
+  background-size: cover;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  z-index: 1;
+  background-color: #000;
+  padding-left: 0px;
+}
+
+.hero-overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 40px;
+}
+
+.hero-content {
+  max-width: 900px;
+  text-align: left;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  line-height: 1.2;
+  
+  /* Make text transparent to show gradient */
+  color: transparent;
+  
+  /* Apply gradient (white to light grey) */
+  background: linear-gradient(to bottom, #ffffff 0%, #d1d1d1 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  
+  /* Create the white glow effect */
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.7), 
+               0 0 20px rgba(255, 255, 255, 0.5), 
+               0 0 30px rgba(255, 255, 255, 0.3);
+}
+
+.hero p {
+  font-size: 20px;
+  color: #fff;
+  margin-bottom: 30px;
+  max-width: 800px;
+}
+
+.hero-btn {
+  display: inline-block;
+  background: #ff5e29;
+  color: #fff;
+  padding: 14px 28px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: #e04e1f;
+}
+
+/* ================= SERVICES SECTION ================= */
+.services {
+  min-height: 60vh;
+  background:
+    radial-gradient(circle at 2% 10%, rgba(0,95,41,0.12), transparent 25%),
+    radial-gradient(circle at bottom right, rgba(255,95,41,0.3), transparent 20%),
+    #000;
+  color: #fff;
+  padding: 40px 30px;
+}
+
+.services-container {
+  max-width: 1400px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.card-inner {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px 30px;
+  border-radius: 12px;
+  text-align: center;
+  height: 100%;
+}
+
+.card-inner i {
+  font-size: 40px;
+  color: #ff5e29;
+  margin-bottom: 20px;
+}
+
+.card-inner h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.card-inner p {
+  color: #fff;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* ================= MAIN CONTENT LAYOUT (70/30) ================= */
+.main-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  gap: 30px;
+}
+
+.blog-container {
+  flex: 0 0 70%;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+  flex: 0 0 30%;
+  max-width: 500px;
+  background: transparent;
+  padding: 20px;
+  border-left: 1px solid #333;
+  height: fit-content;
+}
+
+.sidebar h3 {
+  color: #ff5e29;
+  margin-bottom: 20px;
+}
+
+.sidebar-item {
+    margin-bottom: 30px;
+    border-bottom: 1px solid #222;
+    padding-bottom: 20px;
+}
+
+/* IMAGE CONTAINER IN SIDEBAR */
+.sidebar-image {
+    width: 100%;
+    height: 250px;
+    /* 1. Make background semi-transparent black */
+    background-color: rgba(0, 0, 0, 0.4);                
+    /* 2. Apply the blur effect */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* For Safari support */
+    
+    border-radius: 8px;
+    /* 3. Optional: Add a subtle border to enhance the glass look */
+    border: 1px solid rgba(255, 255, 255, 0.1);                
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+.sidebar-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+}
+
+.sidebar-image:hover {
+    background-color: rgba(0, 0, 0, 0.2); /* Slightly lighter on hover */
+    backdrop-filter: blur(15px); /* Increase blur on hover */
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 94, 41, 0.5); /* Subtle color border on hover */
+}
+
+/* ================= BLOG BODY ================= */
+.blog-body h1 {
+  color: #fff;
+  margin-top: 30px;
+  padding: 0px 0px 10px 0px;
+  font-size: 40px;
+}
+    
+.blog-body h2 {
+  color: #fff;
+  margin-top: 30px;
+  padding: 0px;
+}
+
+.blog-body p {
+  margin-bottom: 15px;
+  color: #fff;
+  line-height: 1.6;
+  padding: 0px 0px 10px 0px;
+  font-size: 18px;
+}
+
+/* ================= TABLE ================= */
+.table-container {
+  overflow-x: auto;
+  margin: 20px 0;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 500px;
+  color: #fff;
+}
+
+.data-table th, .data-table td {
+  border: 1px solid #fff;
+  padding: 12px;
+  text-align: left;
+}
+
+.data-table th {
+  background-color: #222;
+  color: #ff5e29;
+}
+
+/* ================= CTA ================= */
+.cta-section {
+  text-align: center;
+  padding: 100px 20px;
+  background-color: #fff;
+  font-family: 'Arial', sans-serif;
+  border: 1px solid #ff5e29;
+}
+
+.cta-section h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+}
+
+.cta-section h1 span {
+  color: #ff6a00;
+}
+
+.cta-section button {
+  background-color: #ff6a00;
+  color: #fff;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cta-section button:hover {
+  background-color: #e65c00;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  background: linear-gradient(90deg, #000 0%, #2b0d05 100%);
+  color: #ccc;
+  padding: 60px 40px 30px;
+  margin-top: 60px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 40px;
+  max-width: 1600px;
+  margin: auto;
+}
+
+.footer-col h4 {
+  color: #fff;
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.footer-col ul li:hover {
+  color: #ff6a2a;
+}
+
+.brand .logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ff6a2a;
+  margin-bottom: 15px;
+}
+
+.brand .logo span {
+  color: #fff;
+  font-weight: normal;
+}
+
+.social {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #222;
+  color: #fff;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.social a:hover {
+  background: #ff6a2a;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .services-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+  
+  .main-wrapper {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    order: 2;
+    width: 100%;
+    flex: none;
+    border-left: none;
+    border-top: 1px solid #333;
+    margin-top: 30px;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <a href="#"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7yZaed7TJyhp6OdLFDKcY4GjpSv9LH2wNUqP685lnO957CDv4JU2ytbKeX_Xuu133aYUDoYlnyrbDyPWSB0pZopnQdBfBt9XdX12cHJ7VTZTuZvFRFysIRk2f5TGFnIRRcbv3MdpQz-D7AbaF8lY0IQQxl8Ql0xyo82EfqO5MY2BzK_KGrVaNcNmmWTc/s1600/apri-removebg-preview%20%281%29.png" alt="VapriContent"></a>
+  </div>
+
+  <nav class="nav-links">
+    <a href="#">Tugboat <br>T12000 Dubai</a>
+    <a href="#">Tesiyi ultra <br> shisha 35000 puffs UAE</a>
+    <a href="#">Pod Salt <br> 15000 Dubai</a>
+    <a href="#">Lost Mary <br> MT35000 Dubai</a>
+    <a href="#">Al Fakher <br> Crown Bar Dubai</a>
+    <a href="#">Tugboat <br> Vape Dubai</a>
+    <a href="#">Myle <br> Vape Dubai</a>
+    <a href="#">Malaki Flonq Max <br> Smart 10000 Dubai </a>
+    <a href="#">Buy vape <br> online Dubai</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <h1>Pod Salt 15000 Puffs Disposable Vape Dubai | 20mg | 10 Flavors</h1>
+      <p>Get 15,000 puffs of 20mg salt nicotine satisfaction from AED 40 — that’s just 0.0027 AED per puff, the most cost-efficient disposable vape in its class. Choose from 10 flavors including Mango Ice, Grape Ice, Watermelon Breeze, and Caffe Latte. Every device is 100% authentic, rechargeable via USB-C, and features a dual LED display for battery and e-liquid monitoring.</p>
+      <a href="#" class="hero-btn">Learn More</a>
+    </div>
+  </div>
+</section>
+
+<section class="services">
+  <div class="services-container">
+    <div class="service-card">
+      <div class="card-inner">
+        <i class="fa-solid fa-spinner"></i>
+        <h3>Buy and Forget </h3>
+        <p>Up to 15,000 Puffs</p>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<div class="main-wrapper">
+    <div class="blog-container">
+        <section class="blog-body">
+            <h1>Pod Salt 15000 Dubai</h1>
+<div class="separator" style="clear: both;">
+  <a
+    href="#"
+    style="display: block; padding: 1em 0; text-align: center; "
+    ><img
+      alt=""
+      border="0"
+      data-original-height="600"
+      data-original-width="600"
+      src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqxQq7EUIS_uaqdMk6TNcvt6E19p_sc4awX9ViH3B3ZsHmbWkcg71wrE7_v_W5EP_ZsBMoFxZodyoLGbJMR94HSsjM5jTlyFRNEvcjkqtfljHR5YEelajQxwtwxWDrgCk6uXNPHc-sDqv4bS8qNp0l1wynOln0pyT3haT3kJhtfHt3ZtARfGCQ3My_Sa0/s1600/Banana-Ice.webp"
+  /></a>
+</div>
+<p>
+  The Pod Salt 15000 Puffs Disposable Vape in Dubai has quickly become a
+  favorite among vapers looking for a long-lasting, flavorful experience without
+  breaking the bank. Priced at just AED 40 per piece, it offers an incredible
+  15,000 puffs of 20mg salt nicotine, making it one of the most cost-efficient
+  disposable vapes on the market. This means each puff costs only 0.0027 AED,
+  which is far cheaper than traditional cigarettes or smaller disposable
+  devices. Whether you are a seasoned vaper or transitioning from smoking, the
+  Pod Salt 15000 delivers consistent performance and satisfaction.
+</p>
+<p>
+  One of the standout features of the
+  <a
+    href="https://dubaivapegallery.com/product/pod-salt-disposable-15000-puffs-vape-available-in-uae/"
+    ><b>Pod Salt 15000 Dubai</b></a
+  >
+  is its selection of 10 unique flavors. Options include Mango Ice, Grape Ice,
+  Watermelon Breeze, Fresh Mint, Blue Raspberry, Banana Ice, Cantaloupe Ice,
+  Caffe Latte, Cola Lime, and Orange Ice. Each flavor is crafted to provide a
+  smooth, flavorful experience from the first puff to the last, thanks to its
+  advanced mesh coil technology. Fruit flavors like Mango Ice and Watermelon
+  Breeze are refreshing and perfect for warm Dubai weather, while options like
+  Caffe Latte cater to those who enjoy coffee-inspired vaping.
+</p>
+<p>
+  The device itself is designed for convenience and ease of use. It features a
+  rechargeable 650mAh battery with a Type-C fast charging port, ensuring that
+  the battery lasts as long as the e-liquid. A dual LED display monitors both
+  the battery and e-liquid levels, giving vapers a clear view of the device’s
+  status. The draw-activated MTL (Mouth-to-Lung) design replicates the
+  experience of smoking a cigarette, requiring no buttons or complicated
+  settings. This makes it ideal for first-time vapers or anyone switching from
+  traditional smoking.
+</p>
+<p>
+  Pod Salt 15000’s HIT Boost Mesh Coil technology ensures dense vapor and rich
+  flavor throughout its 15,000 puffs. Unlike cheaper disposables, which often
+  lose flavor after a few hundred puffs, this device maintains consistent
+  nicotine delivery and taste until the end. The 20mg salt nicotine strength
+  provides a smooth throat hit that mimics the speed and satisfaction of a
+  cigarette, making it an excellent choice for ex-smokers.
+</p>
+<p>
+  In addition to its performance, the Pod Salt 15000 is also highly practical.
+  Each device is factory-sealed, 100% authentic, and sourced from UAE-authorized
+  distributors. Buyers can enjoy same-day delivery in Dubai if orders are placed
+  before 8 PM, and cash-on-delivery is available across all UAE emirates. For
+  those purchasing in bulk, a full box of 10 devices costs AED 400 with free
+  delivery, making it even more cost-efficient.
+</p>
+<p>
+  Flavors like Grape Ice and Fresh Mint provide bold, refreshing hits, while
+  Blue Raspberry and Banana Ice offer sweet, playful alternatives for those
+  seeking variety. The Cantaloupe Ice flavor brings a unique fruity twist, and
+  Caffe Latte provides a rich, smooth coffee vaping experience. Cola Lime and
+  Orange Ice are inventive blends that deliver fizzy and citrusy satisfaction.
+  With such a wide flavor range, users can find the perfect option for their
+  taste preferences.
+</p>
+<p>
+  The device is also incredibly simple to use. Users simply remove it from the
+  packaging, charge it for 20–30 minutes via USB-C, and inhale to activate. The
+  draw-activated mechanism ensures vapor production without the need for buttons
+  or adjustments, and the dual LED display keeps track of both battery and
+  e-liquid levels. Once the e-liquid is depleted, the device can be disposed of
+  responsibly according to UAE e-waste guidelines.
+</p>
+<p>
+  Compared to traditional cigarettes, the Pod Salt 15000 is far more economical.
+  A pack of cigarettes costing AED 25 might provide roughly 200 puffs at a cost
+  of 0.125 AED per puff, whereas the Pod Salt 15K delivers 15,000 puffs at just
+  0.0027 AED each. This makes it 46 times more cost-efficient, providing
+  long-lasting value without compromising on flavor or satisfaction.
+</p>
+<p>
+  Dubai Vape Gallery ensures that every purchase is secure, authentic, and
+  backed by fast delivery services. Customers can receive their orders in as
+  little as 2–3 hours in Dubai, while Sharjah and Ajman also enjoy same-day
+  delivery. For those outside these cities, next-day delivery is available
+  across the UAE. The gallery also offers expert guidance via WhatsApp to help
+  choose the right flavor for each user’s preferences.
+</p>
+<p>
+  Overall, the Pod Salt 15000 Puffs Disposable Vape offers unbeatable value,
+  extensive flavor options, and a convenient, user-friendly design. Whether you
+  are a heavy vaper seeking maximum puffs or someone switching from cigarettes,
+  this device is built to satisfy. With 15,000 puffs, a rechargeable battery, a
+  dual LED display, and 10 premium flavors, it stands out as one of the most
+  practical and enjoyable disposable vapes currently available in Dubai and the
+  UAE.
+</p>
+
+
+
+
+        </section>
+    </div>
+
+    <aside class="sidebar">
+        <div class="sidebar-image">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi__nRNaPJeYBYQroSuNfQWRPWQLFaO-01ABqGQ10ZAt9BsbriPzWjn_IzewYbOuorqeum_OTjdINamzJB6vH8BVeQKCATIka6xPsDZYL0Pvze8PVYoEoRmIbPBydklxHXY3HWQRAQVYGImsJBzDM-Y30BqcWJINPGr_wUDWG3-uAgjQnDjJFlto8ebf2Y/s1600/duabai-vape-gallary.png" alt="Dubai Vape Gallery">
+        </div>
+        <div class="sidebar-image">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGqPQxxtPCzaG6Ci2_r5GZylvqevPMZpJhIZdOalHnC-pimvr4fix1t6UbQsqkDdUQU4egmEjmINul0e48uCEWb4OCG12fYH8mssqCXT_Gnv6COv1Mp9qPRL6cDgPG0WUIEJX-KEF1_S0BsflRQAbjD_ekQnUFWxEGCBTkozfjoPI3HUoKteFLQ9U5lVA/s1600/celebrities-who-vape-u4.jpg" alt="Celebrities Who Vape | Niel P. Mockford vaping">
+        </div>
+        <div class="sidebar-image">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLgjRMu5WPCbPC0JXMh7Rbxv2GWjc_vrhBPAwVOBcX8q5oa1XAUxv6mu_SOkUvdeZMOvmAUbeLsWWANzNmujAukNcoqlF_9sWqFrgx8Esk6ktZPMErOuN-XaRV3YqfT2ke1zmRmBtHKpG-R9WDmFRIt-Nk5P-5q3PyTDxW4V2xgwqYOwJ8v3ldVAuCh-4/s1600/images%20%2812%29.jpg" alt="Ariel Gorelik-the Founder and Chief Executive Officer (CEO) of MYLÉ Vape.">
+        </div>
+        <div class="sidebar-image">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTIX3xLQnvZYoa7OmyQ4P6r0I9YuEjAjuZrlpsYWc-fudxe5vArF300wTecP8G_hWJ1N6YiQhYB8-_XVIjn5cxmmDGUmdTI4gKKhG-YKvPNkJFQenltPcqDPv23wBrvsjN5FIDRuDKEC939mfBjdB5lsKiBIxD6dG4DJnNQ4cLfKu0BHRybF5Tq50BHww/s1600/page_16_social_preview.webp" alt="the Executive Chairman and CEO of Al Fakher Tobacco Serves">
+        </div>
+        <div class="sidebar-image">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtp3Hs_b8kB3rP_3uIFVIBPzjOJZTFkHe5MNWvv3Q1ixTdLh6yBBcC40yCZvqfcHECARvxNWaKzlfTJjQ34h9zoBF3XnBi7z752pVeBZFlKUN2UE5AmAoF_sAKT-jBq74AIf-WnE4yw3IT2Bmu73qA96i9atM-3g_EgR7RJ5BWRxTPGITZcvtAb9KpSkU/s1600/240710-zyn-nbc-1-ew-300p-84f222.webp" alt="Nicotine Pouches">
+        </div>
+        <div class="sidebar-image">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDplHckXhDZtgJAnFCp-fbYrMfvFbtug8PTOojF-9Q1T81iJnDjciAXpJV8BMZ0Yka3-m9BRlkRLlhUMRKDIWyj81dU4JenlWJpWwV7deoZeGffGh6e_mE7pr3gjxnrKoMHShL-Fpisg5p6UPvSVVnekjIsQL2HauPJ-ztYHUuEMUqtJduJ7pJh9TgvlA/s1600/Fifty_Bar_20000_Disposable_cinnamon_funnel_cake__98161.jpg" alt="50k Rainbow Road Vape Fifty Bar 20K Rainbow Road Disposable Vape">
+        </div>
+        <div class="sidebar-image">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGz31PIWIfdiXQo9otHoH4T4UepMSGW6o7wsyR5O1_O6ONdy3wum5wyjLIjf1vEhQ7iTjfx3_hOL5ogupdXLf3STrdGCHynTNWGXHjJhyphenhyphenifGxwamqbrzY1RyKmgQ0EQw7T9xJgWu1ffdgErw4cR93C1ulIs7lTq7HH0p-BjNRQ1xYF28RsM5MYdEnqL3E/s1600/download%20%2810%29.jpg" alt="Disposable Vapes">
+        </div>
+        <div class="sidebar-image">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg09S_qypvwobh8UrHFDoD76SE2ePcwsEwLOvPIENbIkIY9kr4hgM5boQGrd6N8Nwx5XU9brWKi3Hb0A8QArGEnfoHbxtB1AZavM_YmI5u0w6ww12SHOvgqpgm6rT_kz7-ZI-8U6SaIspuHxOF6kyv2JBdgpfnoz6zMYAJDirjwIktFtAMl2Ir7gGrzNe0/s1600/fifty-bar-v2-disposable-banner-ecigmafia-buy1-get-1-350x600-1-.jpg" alt="Disposable Vape Flavors DISPOSABLE - Dubai Vape Gallery Best Online Vape Shop In Dubai UAE Biggest Online Vape Store">
+        </div>
+        <div class="sidebar-image">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTMCxm1WOl7LZRqqAtwKCjqiLxm2yIsVJIAJ3aIqMry4KFdqCfOp3OjmMyK5IuqWXGyWWWkWG5n5dNgxaAYtFNh1ALhbQ6ZzpszrmgFEBsBQ4hKCeSTOMhSz2w1yq9OEb1pDmvQzXRxO1D1RIoZwrOA_0JALUKmk6Y6fn1iBF7gCa8_nlx9t2G5pqs8WQ/s1600/images%20%2813%29.jpg" alt="Disposable vape">
+        </div>
+        <div class="sidebar-image">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgM2TkzzFPnEQZp7_1HkTmQhfXL5osJjk1dVvF_F3pmb6ivw-ONNeCzlWCuUS9f2EuYqLsFl_wcJWxyL4ifpGVcbNeRxd0ENWp7b-H2iQdACSrsTsyecaEe6M0zhpr-y05uwUZyvvMjp5zEODpu_MxH_AmFRZRlGmy085Q28lvrAjqhQpOOzyPZwYpdnOc/s1600/gettyimages-1970322966.jpeg" alt="Zyn nicotine pouches are flying off shelves.">
+        </div>
+        
+        
+        <div class="sidebar-item">
+            <h3>Top Vapes in Dubai</h3>
+            <p>1. Al Fakher Crown Bar</p>
+            <p>2. Tugboat Super</p>
+        </div>
+        <div class="sidebar-item">
+            <h3>Latest Deals</h3>
+            <p>Check out our special prices on Pod Salt disposables.</p>
+        </div>
+    </aside>
+</div>
+
+<section class="cta-section">
+  <h1>Ready to <span>Enjoy the Flavor?</span></h1>
+  <button>Visit Dubaivapegallery Today!</button>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-col brand">
+      <div class="logo">Vapori <span>Content</span></div>
+      <p>Al Nahda, Dubai, UAE</p>
+      <a href="mailto:thecloudherald@gmail.com" style="color: #ccc; text-decoration: none;">thecloudherald@gmail.com</a>
+    </div>
+    <div class="footer-col">
+      <h4>VAPE Blogs</h4>
+      <ul>
+        <li>Disposable Vapes</li>
+        <li>Nicotine Pouches</li>
+        <li>E Liquid</li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>SOCIAL</h4>
+      <div class="social">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script>
+const header = document.querySelector('header');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 50) {
+    header.classList.add('scrolled');
+  } else {
+    header.classList.remove('scrolled');
+  }
+});
+</script>
+</body>
+</html>
